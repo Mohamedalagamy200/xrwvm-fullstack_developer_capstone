@@ -6,3 +6,10 @@ About.html: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capst
 Contact.html: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/server/frontend/static/Contact.html
 django_server.txt: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/django_server.txt
 Application URL: https://mohamedalaga-8000.theianext-0-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/
+
+Module 2 - Application: User Management
+Register.jsx: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/server/frontend/src/components/Register/Register.jsx
+loginuser.txt: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/loginuser.txt
+logoutuser.txt: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/logoutuser.txt
+Login page: https://mohamedalaga-8000.theianext-0-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/login/
+Register page: https://mohamedalaga-8000.theianext-0-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/register/

@@ -13,3 +13,10 @@ loginuser.txt: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_ca
 logoutuser.txt: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/logoutuser.txt
 Login page: https://mohamedalaga-8000.theianext-0-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/login/
 Register page: https://mohamedalaga-8000.theianext-0-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/register/
+
+Module 3 - Express-Mongo backend:
+app.js: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/server/database/app.js
+getdealerreviews: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/getdealerreviews
+getalldealers: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/getalldealers
+getdealerbyid: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/getdealerbyid
+getdealersbyState: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/getdealersbyState

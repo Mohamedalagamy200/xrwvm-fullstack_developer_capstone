@@ -1,0 +1,8 @@
+Full Stack Application Development Capstone Project - Submission URLs
+GitHub repository: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone
+
+Module 1 - Application: Static Pages
+About.html: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/server/frontend/static/About.html
+Contact.html: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/server/frontend/static/Contact.html
+django_server.txt: https://github.com/Mohamedalagamy200/xrwvm-fullstack_developer_capstone/blob/main/django_server.txt
+Application URL: https://mohamedalaga-8000.theianext-0-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/
